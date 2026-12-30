@@ -1,0 +1,13 @@
+{
+  "autoSaveInterval": 10,
+  "differentIntervalCommitAndPush": true,
+  "autoPushInterval": 0,
+  "autoPullInterval": 0,
+  "autoPullOnBoot": false,
+  "commitMessage": "vault backup: {{date}}",
+  "autoCommitMessage": "vault backup: {{date}}",
+  "commitDateFormat": "YYYY-MM-DD HH:mm:ss",
+  "disablePopups": false,
+  "showStatusBar": true,
+  "showBranchStatusBar": true
+}
