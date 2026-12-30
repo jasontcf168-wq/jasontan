@@ -1,0 +1,10 @@
+# Obsidian 界面状态（每台设备各自维护，不同步）
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+.obsidian/cache
+# 回收站与系统文件
+.trash/
+.DS_Store
+Thumbs.db
+desktop.ini
